@@ -84,7 +84,7 @@ Solution: Compaction.
 
 Compaction is a technique in which the OS moves allocated processes together so that all scattered free spaces become one contiguous block.
 
-It is also called Defragmentation in the context of this lecture.
+Compaction is also called defragmentation.
 
 ### Before Compaction
 

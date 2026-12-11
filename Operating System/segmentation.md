@@ -289,7 +289,7 @@ A. Internal fragmentation
 
 Internal fragmentation means memory is allocated but some space inside the allocated block remains unused.
 
-Your lecture explains this using paging.
+Paging is a common way to illustrate this.
 
 Example:
 

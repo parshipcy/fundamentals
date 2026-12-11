@@ -37,16 +37,17 @@
 
 | Topic | File |
 | --- | --- |
-| Why OOP | [notes](<Object-Oriented Programming/paradigm.md>) |
-| Constructor functions | [notes](<Object-Oriented Programming/constructors.md>) |
-| Prototype | [notes](<Object-Oriented Programming/prototype.md>) |
-| Classes | [notes](<Object-Oriented Programming/classes.md>) |
-| Inheritance | [notes](<Object-Oriented Programming/inheritance.md>) |
-| Encapsulation | [notes](<Object-Oriented Programming/encapsulation.md>) |
-| Static properties & methods | [notes](<Object-Oriented Programming/static.md>) |
+| Why OOP | [notes](<Object Oriented Programming/paradigm.md>) |
+| Constructor functions | [notes](<Object Oriented Programming/constructors.md>) |
+| Prototype | [notes](<Object Oriented Programming/prototype.md>) |
+| Classes | [notes](<Object Oriented Programming/classes.md>) |
+| Inheritance | [notes](<Object Oriented Programming/inheritance.md>) |
+| Encapsulation | [notes](<Object Oriented Programming/encapsulation.md>) |
+| Static properties & methods | [notes](<Object Oriented Programming/static.md>) |
 
 ## Database Management System
 
 | Topic | File |
 | --- | --- |
 | Inroduction | [notes](<Database Management System/intro.md>) |
+| DBMS Architecture | [notes](<Database Management System/architecture.md>) |
