@@ -52,3 +52,4 @@
 | Inroduction | [notes](<Database Management System/intro.md>) |
 | DBMS Architecture | [notes](<Database Management System/architecture.md>) |
 | Entity-Relationship (ER) Model | [notes](<Database Management System/er-model.md>) |
+| Extended ER (EER) Features | [notes](<Database Management System/extended-er.md>) |
