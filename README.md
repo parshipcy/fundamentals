@@ -53,4 +53,5 @@
 | DBMS Architecture | [notes](<Database Management System/architecture.md>) |
 | Entity-Relationship (ER) Model | [notes](<Database Management System/er-model.md>) |
 | Extended ER (EER) Features | [notes](<Database Management System/extended-er.md>) |
-| ER Diagram Construction (Banking System) | [notes](<Database Management System/banking-system-er-model.md>) |
+| Banking System ER Model | [notes](<Database Management System/banking-system-er-model.md>) |
+| Facebook ER Model | [notes](<Database Management System/facebook-er-model.md>) |

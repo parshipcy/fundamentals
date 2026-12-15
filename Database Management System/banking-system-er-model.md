@@ -1,4 +1,4 @@
-# ER Diagram Construction (Banking System)
+# Banking System ER Model
 
 ## 1. Steps to Draw an ER Diagram
 
@@ -217,7 +217,7 @@ A double line on the Payment side does **not** mean every Loan must already have
 
 The figure below puts the entity sets, attributes, and relationships from the sections above into one banking ER diagram.
 
-![Complete banking system ER diagram](assets/think-formulate-er-diagram.png)
+![Complete banking system ER diagram](assets/banking-system-er-diagram.png)
 
 **What the diagram shows:**
 
