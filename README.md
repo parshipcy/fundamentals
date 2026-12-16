@@ -55,3 +55,4 @@
 | Extended ER (EER) Features | [notes](<Database Management System/extended-er.md>) |
 | Banking System ER Model | [notes](<Database Management System/banking-system-er-model.md>) |
 | Facebook ER Model | [notes](<Database Management System/facebook-er-model.md>) |
+| Relational Model | [notes](<Database Management System/relational-model.md>) |
